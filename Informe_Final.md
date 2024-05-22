@@ -12,8 +12,12 @@ Una vez integrados los datasets, se agregarán cinco columnas adicionales, gener
 Para el desarrollo de este proyecto se utilizará un caso de estudio particular, que se centra en LendingClub, la plataforma de préstamos entre particulares más grande del mundo, con sede en San Francisco, California. LendingClub fue la primera empresa de préstamos entre particulares en registrar sus ofertas como valores con la Comisión de Bolsa y Valores (SEC) y en ofrecer la negociación de préstamos en un mercado secundario, resolver este caso de estudio nos dará una idea de cómo se resuelven problemas empresariales reales utilizando el análisis exploratorio de datos (EDA) y el aprendizaje automático (Machine Learning).
 
 ## 2. Marco teórico de las tecnologías/librerías usadas
-
 ### Librerias Usadas
+Para llevar a cabo este proyecto, utilizamos una variedad de librerías de software libre que nos permiten realizar un análisis exhaustivo y una visualización detallada de los datos, estas herramientas nos facilitan la carga, manipulación e integración de los datos provenientes de diferentes fuentes, así como la creación de nuevas columnas derivadas y la generación de gráficos y representaciones visuales de alta calidad.A continuación explicaré en detalle cómo cada una de estas librerías contribuye al desarrollo del proyecto.
+
+
+#### Pandas
+
 
 
 3. Descripción del dataset usado
