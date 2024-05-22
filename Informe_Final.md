@@ -1,5 +1,7 @@
 # Trabajo Final
-## 1. Introducción
+
+
+> Introducción
 
 En la era de la información, el uso de la inteligencia artificial (IA) se ha convertido en un componente fundamental para la toma de decisiones basadas en datos, es por ello que este proyecto tiene como objetivo desarrollar una aplicación de inteligencia artificial utilizando librerías de software libre y herramientas colaborativas, garantizando tanto la accesibilidad como la reproducibilidad de los resultados.
 
@@ -11,6 +13,7 @@ Para el desarrollo de este proyecto se utilizará un caso de estudio particular,
 
 ## 2. Marco teórico de las tecnologías/librerías usadas
 
+### Librerias Usadas
 
 
 3. Descripción del dataset usado
