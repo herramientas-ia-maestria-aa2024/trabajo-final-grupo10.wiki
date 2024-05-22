@@ -1,7 +1,7 @@
 # Trabajo Final
 
 
-> Introducción
+> ## Introducción
 
 En la era de la información, el uso de la inteligencia artificial (IA) se ha convertido en un componente fundamental para la toma de decisiones basadas en datos, es por ello que este proyecto tiene como objetivo desarrollar una aplicación de inteligencia artificial utilizando librerías de software libre y herramientas colaborativas, garantizando tanto la accesibilidad como la reproducibilidad de los resultados.
 
@@ -12,7 +12,6 @@ Una vez integrados los datasets, se agregarán cinco columnas adicionales, gener
 Para el desarrollo de este proyecto se utilizará un caso de estudio particular, que se centra en LendingClub, la plataforma de préstamos entre particulares más grande del mundo, con sede en San Francisco, California. LendingClub fue la primera empresa de préstamos entre particulares en registrar sus ofertas como valores con la Comisión de Bolsa y Valores (SEC) y en ofrecer la negociación de préstamos en un mercado secundario, resolver este caso de estudio nos dará una idea de cómo se resuelven problemas empresariales reales utilizando el análisis exploratorio de datos (EDA) y el aprendizaje automático (Machine Learning).
 
 ## 2. Marco teórico de las tecnologías/librerías usadas
-
 
 ### Librerias Usadas
 
