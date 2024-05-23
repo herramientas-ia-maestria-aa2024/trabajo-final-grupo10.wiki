@@ -97,6 +97,12 @@ Es una biblioteca de código abierto que se ha convertido en un pilar fundamenta
 
 Para los Data Scientists, Pandas brinda una serie de ventajas significativas, incluida la capacidad de manejar datos faltantes de manera eficaz, insertar o eliminar columnas en DataFrames con facilidad, y automatizar la alineación de datos con etiquetas. La herramienta de agrupación de datos de Pandas permite realizar operaciones complejas de agregación y transformación sobre conjuntos de datos, mientras que las funcionalidades de indexación inteligente y fusión flexible facilitan la manipulación de datos complejos. Además, su integración con otras bibliotecas de Python y su amplia comunidad de usuarios hacen de Pandas una opción confiable y poderosa para cualquier proyecto de análisis de datos. (DataScientest, 2023)
 
+#### Numpy 
+NumPy, la abreviatura de "Numerical Python", constituye una piedra angular en la programación científica de Python, ofreciendo una amplia gama de funcionalidades para manipular y analizar datos de forma eficiente, esta biblioteca de código abierto es esencial para diversas disciplinas, desde la Data Science hasta la ingeniería y las matemáticas, proporcionando herramientas poderosas para realizar operaciones matemáticas y estadísticas complejas, su integración con otros lenguajes como C/C++ y Fortran permite un rendimiento óptimo, convirtiéndola en una opción preferida para el procesamiento de datos a gran escala.
+
+La estructura principal en NumPy es el "ndarray" (array multidimensional), que ofrece capacidades avanzadas para manipular datos homogéneos en matrices de varias dimensiones. Esto facilita la realización de operaciones multidimensionales y la reorganización eficiente de datos numéricos, se destaca por su eficiencia y versatilidad en el manejo de grandes volúmenes de datos, siendo una herramienta esencial para proyectos que requieren cálculos numéricos intensivos y análisis de datos complejos, además, su papel crucial como base para otras bibliotecas populares en Python, como TensorFlow y Scikit-learn, subraya su importancia en el ecosistema de la ciencia de datos y la programación científica en general. (DataScientest, 2023a)
+
+
 
 3. Descripción del dataset usado
 4. Descripción de los pasos realizados en el proyecto
@@ -104,4 +110,6 @@ Para los Data Scientists, Pandas brinda una serie de ventajas significativas, in
 
 ## Conclusiones
 ## Bibliografía
-DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
+- DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
+
+- DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
