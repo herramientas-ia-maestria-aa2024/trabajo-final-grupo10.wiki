@@ -112,6 +112,10 @@ En esta gráfica se representa los estados de Estados Unidos, donde más prestam
 
 Estas gráficas muestran el número de pagos de los préstamos para los meses que se solicitaron, así como la propiedad de la persona que solicita el préstamo, la tercera muestran dónde se encuentra el préstamo y la cuarta muestran el propósito por el cual solicitaron el préstamo.
 
+![WhatsApp Image 2024-05-22 at 8 09 33 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/d5b8cfa5-2dbb-4844-8027-57a4d6a06099)
+
+Esta gráfica se representa los tipos de préstamos relacionados con el estado del préstamos, haciendo la comparativa de de las barras azules que si han pagado y las barras naranjas quedando como deudores
+
 5. Conclusiones
 6. Bibliografía
 - https://www.kaggle.com/datasets/wordsforthewise/lending-club
