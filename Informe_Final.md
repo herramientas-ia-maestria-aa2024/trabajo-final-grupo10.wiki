@@ -93,27 +93,25 @@ Para llevar a cabo este proyecto, utilizamos una variedad de librerías de softw
 
 
 #### Pandas
-Es una biblioteca de código abierto que se ha convertido en un pilar fundamental para la manipulación y análisis de datos en Python, su versatilidad y facilidad de uso la hacen indispensable para Data Scientists y desarrolladores, permitiendo cargar, alinear, manipular y fusionar datos con eficiencia, gracias a su capacidad para trabajar con DataFrames, tablas de datos bidimensionales, Pandas facilita el manejo de conjuntos de datos estructurados, ya sea para análisis estadístico, manipulación de datos tabulares o trabajo con series temporales. Además, Pandas ofrece una amplia gama de funcionalidades, desde importar y exportar datos en diversos formatos hasta limpieza de datos y operaciones avanzadas de agrupación y transformación.
 
-Para los Data Scientists, Pandas brinda una serie de ventajas significativas, incluida la capacidad de manejar datos faltantes de manera eficaz, insertar o eliminar columnas en DataFrames con facilidad, y automatizar la alineación de datos con etiquetas. La herramienta de agrupación de datos de Pandas permite realizar operaciones complejas de agregación y transformación sobre conjuntos de datos, mientras que las funcionalidades de indexación inteligente y fusión flexible facilitan la manipulación de datos complejos. Además, su integración con otras bibliotecas de Python y su amplia comunidad de usuarios hacen de Pandas una opción confiable y poderosa para cualquier proyecto de análisis de datos. (DataScientest, 2023)
 
-#### Numpy 
-NumPy, la abreviatura de "Numerical Python", constituye una piedra angular en la programación científica de Python, ofreciendo una amplia gama de funcionalidades para manipular y analizar datos de forma eficiente, esta biblioteca de código abierto es esencial para diversas disciplinas, desde la Data Science hasta la ingeniería y las matemáticas, proporcionando herramientas poderosas para realizar operaciones matemáticas y estadísticas complejas, su integración con otros lenguajes como C/C++ y Fortran permite un rendimiento óptimo, convirtiéndola en una opción preferida para el procesamiento de datos a gran escala.
-
-La estructura principal en NumPy es el "ndarray" (array multidimensional), que ofrece capacidades avanzadas para manipular datos homogéneos en matrices de varias dimensiones. Esto facilita la realización de operaciones multidimensionales y la reorganización eficiente de datos numéricos, se destaca por su eficiencia y versatilidad en el manejo de grandes volúmenes de datos, siendo una herramienta esencial para proyectos que requieren cálculos numéricos intensivos y análisis de datos complejos, además, su papel crucial como base para otras bibliotecas populares en Python, como TensorFlow y Scikit-learn, subraya su importancia en el ecosistema de la ciencia de datos y la programación científica en general. (DataScientest, 2023a)
-#### Searborn
-Seaborn se presenta como una biblioteca de visualización altamente versátil para la creación de gráficos estadísticos en Python. Destaca por sus atractivos estilos predeterminados y paletas de colores, que mejoran la presentación de los gráficos, y por su integración fluida con las estructuras de datos de Pandas y la potencia de Matplotlib, su objetivo principal es poner la visualización en el centro de la exploración y comprensión de datos, proporcionando una API que facilita el cambio entre diferentes representaciones visuales de las variables, promoviendo así una comprensión más profunda del conjunto de datos.
-
-Seaborn abarca diversas categorías de trazados que abordan distintos aspectos de la relación entre variables, desde gráficos relacionales que exploran la relación entre dos variables, hasta gráficos categóricos que se centran en variables de tipo categórico, y gráficos de distribución que analizan distribuciones univariadas y bivariadas, además, incluye gráficos de regresión que proporcionan una guía visual para resaltar patrones en los datos, así como gráficos matriciales y cuadrículas de múltiples gráficos para un análisis visual más completo y detallado de los datos. GeeksforGeeks (2023)
 
 3. Descripción del dataset usado
+
+Este dataset contiene toda la información de LendingClub que se encuentra en su sitio web. Los archivos de préstamos aceptados y rechazados están separados. Los puntajes FICO, que solo se pueden descargar cuando inicia sesión en LendingClub, también están incluidos en los préstamos aceptados.
+Contiene un total de 93 variables y 1 296 572 registros
+
 4. Descripción de los pasos realizados en el proyecto
+
   4.1. Incluir una breve descripción de las visualizaciones generadas
+![WhatsApp Image 2024-05-22 at 7 46 50 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/2cb11813-d33b-4348-8fab-c0dd3c90cfe7)
 
-## Conclusiones
-## Bibliografía
-- DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
+En esta gráfica se representa los estados de Estados Unidos, donde más prestamos realiza la gente, esta gráfica fue hecha a partir de la librería plotly
 
-- DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
+![WhatsApp Image 2024-05-22 at 7 52 12 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/e2e19f62-fa65-4f78-99f7-e9c57ab218a4)
 
-- GeeksforGeeks. (2023, 23 mayo). Introduction to Seaborn   Python. GeeksforGeeks. https://www.geeksforgeeks.org/introduction-to-seaborn-python/
+Estas gráficas muestran el número de pagos de los préstamos para los meses que se solicitaron, así como la propiedad de la persona que solicita el préstamo, la tercera muestran dónde se encuentra el préstamo y la cuarta muestran el propósito por el cual solicitaron el préstamo.
+
+5. Conclusiones
+6. Bibliografía
+- https://www.kaggle.com/datasets/wordsforthewise/lending-club
