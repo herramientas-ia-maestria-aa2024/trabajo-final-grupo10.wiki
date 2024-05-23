@@ -101,8 +101,10 @@ Para los Data Scientists, Pandas brinda una serie de ventajas significativas, in
 NumPy, la abreviatura de "Numerical Python", constituye una piedra angular en la programación científica de Python, ofreciendo una amplia gama de funcionalidades para manipular y analizar datos de forma eficiente, esta biblioteca de código abierto es esencial para diversas disciplinas, desde la Data Science hasta la ingeniería y las matemáticas, proporcionando herramientas poderosas para realizar operaciones matemáticas y estadísticas complejas, su integración con otros lenguajes como C/C++ y Fortran permite un rendimiento óptimo, convirtiéndola en una opción preferida para el procesamiento de datos a gran escala.
 
 La estructura principal en NumPy es el "ndarray" (array multidimensional), que ofrece capacidades avanzadas para manipular datos homogéneos en matrices de varias dimensiones. Esto facilita la realización de operaciones multidimensionales y la reorganización eficiente de datos numéricos, se destaca por su eficiencia y versatilidad en el manejo de grandes volúmenes de datos, siendo una herramienta esencial para proyectos que requieren cálculos numéricos intensivos y análisis de datos complejos, además, su papel crucial como base para otras bibliotecas populares en Python, como TensorFlow y Scikit-learn, subraya su importancia en el ecosistema de la ciencia de datos y la programación científica en general. (DataScientest, 2023a)
+#### Searborn
+Seaborn se presenta como una biblioteca de visualización altamente versátil para la creación de gráficos estadísticos en Python. Destaca por sus atractivos estilos predeterminados y paletas de colores, que mejoran la presentación de los gráficos, y por su integración fluida con las estructuras de datos de Pandas y la potencia de Matplotlib, su objetivo principal es poner la visualización en el centro de la exploración y comprensión de datos, proporcionando una API que facilita el cambio entre diferentes representaciones visuales de las variables, promoviendo así una comprensión más profunda del conjunto de datos.
 
-
+Seaborn abarca diversas categorías de trazados que abordan distintos aspectos de la relación entre variables, desde gráficos relacionales que exploran la relación entre dos variables, hasta gráficos categóricos que se centran en variables de tipo categórico, y gráficos de distribución que analizan distribuciones univariadas y bivariadas, además, incluye gráficos de regresión que proporcionan una guía visual para resaltar patrones en los datos, así como gráficos matriciales y cuadrículas de múltiples gráficos para un análisis visual más completo y detallado de los datos. GeeksforGeeks (2023)
 
 3. Descripción del dataset usado
 4. Descripción de los pasos realizados en el proyecto
@@ -113,3 +115,5 @@ La estructura principal en NumPy es el "ndarray" (array multidimensional), que o
 - DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
 
 - DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
+
+- GeeksforGeeks. (2023, 23 mayo). Introduction to Seaborn   Python. GeeksforGeeks. https://www.geeksforgeeks.org/introduction-to-seaborn-python/
