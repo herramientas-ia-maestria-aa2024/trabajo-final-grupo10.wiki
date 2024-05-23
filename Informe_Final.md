@@ -93,12 +93,15 @@ Para llevar a cabo este proyecto, utilizamos una variedad de librerías de softw
 
 
 #### Pandas
+Es una biblioteca de código abierto que se ha convertido en un pilar fundamental para la manipulación y análisis de datos en Python, su versatilidad y facilidad de uso la hacen indispensable para Data Scientists y desarrolladores, permitiendo cargar, alinear, manipular y fusionar datos con eficiencia, gracias a su capacidad para trabajar con DataFrames, tablas de datos bidimensionales, Pandas facilita el manejo de conjuntos de datos estructurados, ya sea para análisis estadístico, manipulación de datos tabulares o trabajo con series temporales. Además, Pandas ofrece una amplia gama de funcionalidades, desde importar y exportar datos en diversos formatos hasta limpieza de datos y operaciones avanzadas de agrupación y transformación.
 
+Para los Data Scientists, Pandas brinda una serie de ventajas significativas, incluida la capacidad de manejar datos faltantes de manera eficaz, insertar o eliminar columnas en DataFrames con facilidad, y automatizar la alineación de datos con etiquetas. La herramienta de agrupación de datos de Pandas permite realizar operaciones complejas de agregación y transformación sobre conjuntos de datos, mientras que las funcionalidades de indexación inteligente y fusión flexible facilitan la manipulación de datos complejos. Además, su integración con otras bibliotecas de Python y su amplia comunidad de usuarios hacen de Pandas una opción confiable y poderosa para cualquier proyecto de análisis de datos. (DataScientest, 2023)
 
 
 3. Descripción del dataset usado
 4. Descripción de los pasos realizados en el proyecto
   4.1. Incluir una breve descripción de las visualizaciones generadas
 
-5. Conclusiones
-6. Bibliografía
+## Conclusiones
+## Bibliografía
+DataScientest. (2023, 30 octubre). Pandas : La biblioteca de Python dedicada a la Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/pandas-python
