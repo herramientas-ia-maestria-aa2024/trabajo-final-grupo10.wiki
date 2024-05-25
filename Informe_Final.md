@@ -91,14 +91,20 @@ Para llevar a cabo este proyecto, utilizamos una variedad de librerías de softw
 
 #### Pandas
 
+#### Numpy
 
+NumPy, abreviatura de "Numerical Python", es una biblioteca de código abierto en Python diseñada para la programación científica. Se utiliza ampliamente en Data Science, ingeniería, matemáticas y otras disciplinas científicas debido a su capacidad para manejar cálculos matemáticos y estadísticos complejos de manera eficiente. Esta herramienta es esencial para operaciones con matrices y arrays multidimensionales, y su integración con lenguajes como C/C++ y Fortran es sencilla.
 
-3. Descripción del dataset usado
+La plataforma se basa en objetos multidimensionales llamados "arrays" y proporciona un conjunto de herramientas para la integración en Python. Combina las ventajas de C y Python, sirviendo como una alternativa poderosa a MATLAB. Los datos numéricos organizados en arrays permiten realizar funciones y operaciones multidimensionales, lo que simplifica enormemente muchas tareas en Data Science.
+
+Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
+
+## Descripción del dataset usado
 
 Este dataset contiene toda la información de LendingClub que se encuentra en su sitio web. Los archivos de préstamos aceptados y rechazados están separados. Los puntajes FICO, que solo se pueden descargar cuando inicia sesión en LendingClub, también están incluidos en los préstamos aceptados.
 Contiene un total de 93 variables y 1 296 572 registros
 
-4. Descripción de los pasos realizados en el proyecto
+## Descripción de los pasos realizados en el proyecto
 
   4.1. Incluir una breve descripción de las visualizaciones generadas
 ![WhatsApp Image 2024-05-22 at 7 46 50 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/2cb11813-d33b-4348-8fab-c0dd3c90cfe7)
@@ -113,13 +119,7 @@ Estas gráficas muestran el número de pagos de los préstamos para los meses qu
 
 Esta gráfica se representa los tipos de préstamos relacionados con el estado del préstamos, haciendo la comparativa de de las barras azules que si han pagado y las barras naranjas quedando como deudores
 
-#### Numpy
 
-NumPy, abreviatura de "Numerical Python", es una biblioteca de código abierto en Python diseñada para la programación científica. Se utiliza ampliamente en Data Science, ingeniería, matemáticas y otras disciplinas científicas debido a su capacidad para manejar cálculos matemáticos y estadísticos complejos de manera eficiente. Esta herramienta es esencial para operaciones con matrices y arrays multidimensionales, y su integración con lenguajes como C/C++ y Fortran es sencilla.
-
-La plataforma se basa en objetos multidimensionales llamados "arrays" y proporciona un conjunto de herramientas para la integración en Python. Combina las ventajas de C y Python, sirviendo como una alternativa poderosa a MATLAB. Los datos numéricos organizados en arrays permiten realizar funciones y operaciones multidimensionales, lo que simplifica enormemente muchas tareas en Data Science.
-
-Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
 
 
 
