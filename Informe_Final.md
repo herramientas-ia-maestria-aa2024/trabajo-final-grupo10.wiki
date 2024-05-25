@@ -1,8 +1,5 @@
 # Trabajo Final
-
-
 > ## Introducción
-
 En la era de la información, el uso de la inteligencia artificial (IA) se ha convertido en un componente fundamental para la toma de decisiones basadas en datos, es por ello que este proyecto tiene como objetivo desarrollar una aplicación de inteligencia artificial utilizando librerías de software libre y herramientas colaborativas, garantizando tanto la accesibilidad como la reproducibilidad de los resultados.
 
 La aplicación desarrollada en este proyecto se centrará en el procesamiento y análisis de datos provenientes de dos datasets distintos: uno originado en un archivo CSV y otro almacenado en una base de datos, se hará uso de la librería Pandas para consumir y manipular la información de ambos datasets, facilitando así la integración y análisis de los datos.
@@ -118,7 +115,20 @@ Esta gráfica se representa los tipos de préstamos relacionados con el estado d
 
 #### Numpy
 
+NumPy, abreviatura de "Numerical Python", es una biblioteca de código abierto en Python diseñada para la programación científica. Se utiliza ampliamente en Data Science, ingeniería, matemáticas y otras disciplinas científicas debido a su capacidad para manejar cálculos matemáticos y estadísticos complejos de manera eficiente. Esta herramienta es esencial para operaciones con matrices y arrays multidimensionales, y su integración con lenguajes como C/C++ y Fortran es sencilla.
+
+La plataforma se basa en objetos multidimensionales llamados "arrays" y proporciona un conjunto de herramientas para la integración en Python. Combina las ventajas de C y Python, sirviendo como una alternativa poderosa a MATLAB. Los datos numéricos organizados en arrays permiten realizar funciones y operaciones multidimensionales, lo que simplifica enormemente muchas tareas en Data Science.
+
+Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
+
+
+
+
+
+
+
 
 5. Conclusiones
 6. Bibliografía
 - https://www.kaggle.com/datasets/wordsforthewise/lending-club
+DataScientest. (2023c, octubre 30). NumPy : La biblioteca de Python más utilizada en Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/numpy-la-biblioteca-python
