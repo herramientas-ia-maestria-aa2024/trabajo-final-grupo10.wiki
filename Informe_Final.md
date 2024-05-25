@@ -29,7 +29,7 @@ La plataforma se basa en objetos multidimensionales llamados "arrays" y proporci
 Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
 
 
-Para el desarrollo de este proyecto se hizo uso de la metodología CRISP-DM, que sirve para llevar una estructura ordenada en la minería de datos, dicha metodología consta de 6 fases, que son las siguientes:
+- Para el desarrollo de este proyecto se hizo uso de la metodología CRISP-DM, que sirve para llevar una estructura ordenada en la minería de datos, dicha metodología consta de 6 fases, que son las siguientes:
 
 **1. Comprensión del negocio:**
 
