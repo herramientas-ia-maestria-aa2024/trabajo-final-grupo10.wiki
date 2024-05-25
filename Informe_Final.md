@@ -9,6 +9,25 @@ Una vez integrados los datasets, se agregarán cinco columnas adicionales, gener
 Para el desarrollo de este proyecto se utilizará un caso de estudio particular, que se centra en LendingClub, la plataforma de préstamos entre particulares más grande del mundo, con sede en San Francisco, California. LendingClub fue la primera empresa de préstamos entre particulares en registrar sus ofertas como valores con la Comisión de Bolsa y Valores (SEC) y en ofrecer la negociación de préstamos en un mercado secundario, resolver este caso de estudio nos dará una idea de cómo se resuelven problemas empresariales reales utilizando el análisis exploratorio de datos (EDA) y el aprendizaje automático (Machine Learning).
 
 ## 2. Marco teórico de las tecnologías/librerías usadas
+### Librerias Usadas
+Para llevar a cabo este proyecto, utilizamos una variedad de librerías de software libre que nos permiten realizar un análisis exhaustivo y una visualización detallada de los datos, estas herramientas nos facilitan la carga, manipulación e integración de los datos provenientes de diferentes fuentes, así como la creación de nuevas columnas derivadas y la generación de gráficos y representaciones visuales de alta calidad.A continuación explicaré en detalle cómo cada una de estas librerías contribuye al desarrollo del proyecto.
+
+
+#### Pandas
+En el ámbito de la Computación y la Ciencia de Datos, pandas es una biblioteca de software que extiende las capacidades de NumPy para la manipulación y análisis de datos en Python. Esta herramienta es particularmente conocida por ofrecer estructuras de datos avanzadas y operaciones eficientes para trabajar con tablas numéricas y series temporales.
+
+Una de sus características distintivas es la estructura de datos principal, el DataFrame, que permite la manipulación de datos con indexación integrada. La biblioteca proporciona herramientas para leer y escribir datos entre estructuras en memoria y diversos formatos de archivo. Además, facilita la alineación de datos, el manejo de valores faltantes, la reestructuración y segmentación de conjuntos de datos, así como la inserción y eliminación de columnas. Esto incluye funcionalidades avanzadas como la segmentación vertical basada en etiquetas y la segmentación horizontal de grandes conjuntos de datos, además de permitir una indexación sofisticada y eficiente.
+
+Además, permite realizar operaciones complejas en cadena, como dividir, aplicar y combinar datos, además de fusionar y unir conjuntos de datos. Soporta la indexación jerárquica de ejes, lo que facilita el trabajo con datos de alta dimensión en estructuras más manejables. También ofrece funcionalidades específicas para series temporales, como la generación de rangos de fechas, la conversión de frecuencias y el cálculo de estadísticas y regresiones lineales sobre ventanas móviles. Esta versatilidad y facilidad de uso la convierten en una herramienta esencial para el tratamiento de datos, adecuada tanto para programadores novatos como para expertos, contribuyendo a la popularidad y demanda de Python en la industria.(Pandas: Herramienta Básica Para el Data Science, 2019)
+
+#### Numpy
+
+NumPy, abreviatura de "Numerical Python", es una biblioteca de código abierto en Python diseñada para la programación científica. Se utiliza ampliamente en Data Science, ingeniería, matemáticas y otras disciplinas científicas debido a su capacidad para manejar cálculos matemáticos y estadísticos complejos de manera eficiente. Esta herramienta es esencial para operaciones con matrices y arrays multidimensionales, y su integración con lenguajes como C/C++ y Fortran es sencilla.
+
+La plataforma se basa en objetos multidimensionales llamados "arrays" y proporciona un conjunto de herramientas para la integración en Python. Combina las ventajas de C y Python, sirviendo como una alternativa poderosa a MATLAB. Los datos numéricos organizados en arrays permiten realizar funciones y operaciones multidimensionales, lo que simplifica enormemente muchas tareas en Data Science.
+
+Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
+
 
 Para el desarrollo de este proyecto se hizo uso de la metodología CRISP-DM, que sirve para llevar una estructura ordenada en la minería de datos, dicha metodología consta de 6 fases, que son las siguientes:
 
@@ -85,19 +104,6 @@ La evaluación es la fase en la que se mide el rendimiento del modelo para asegu
 
 El despliegue es la fase final del proyecto donde el modelo desarrollado se pone en producción para ser utilizado en un entorno real, lo que implica la implementación del modelo, integrándolo en los sistemas existentes de la empresa, como aplicaciones web o sistemas de gestión de bases de datos, una vez en producción, el modelo debe ser monitoreado y mantenido regularmente para detectar y corregir problemas, asegurando que continúe siendo preciso y relevante con el tiempo, por lo cual es fundamental realizar actualizaciones periódicas y reentrenamientos del modelo con nuevos datos para mantener su eficacia.
 
-### Librerias Usadas
-Para llevar a cabo este proyecto, utilizamos una variedad de librerías de software libre que nos permiten realizar un análisis exhaustivo y una visualización detallada de los datos, estas herramientas nos facilitan la carga, manipulación e integración de los datos provenientes de diferentes fuentes, así como la creación de nuevas columnas derivadas y la generación de gráficos y representaciones visuales de alta calidad.A continuación explicaré en detalle cómo cada una de estas librerías contribuye al desarrollo del proyecto.
-
-
-#### Pandas
-
-#### Numpy
-
-NumPy, abreviatura de "Numerical Python", es una biblioteca de código abierto en Python diseñada para la programación científica. Se utiliza ampliamente en Data Science, ingeniería, matemáticas y otras disciplinas científicas debido a su capacidad para manejar cálculos matemáticos y estadísticos complejos de manera eficiente. Esta herramienta es esencial para operaciones con matrices y arrays multidimensionales, y su integración con lenguajes como C/C++ y Fortran es sencilla.
-
-La plataforma se basa en objetos multidimensionales llamados "arrays" y proporciona un conjunto de herramientas para la integración en Python. Combina las ventajas de C y Python, sirviendo como una alternativa poderosa a MATLAB. Los datos numéricos organizados en arrays permiten realizar funciones y operaciones multidimensionales, lo que simplifica enormemente muchas tareas en Data Science.
-
-Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
 
 ## Descripción del dataset usado
 
@@ -128,7 +134,8 @@ Esta gráfica se representa los tipos de préstamos relacionados con el estado d
 
 
 
-5. Conclusiones
-6. Bibliografía
+## 5. Conclusiones
+## 6. Bibliografía
 - https://www.kaggle.com/datasets/wordsforthewise/lending-club
-DataScientest. (2023c, octubre 30). NumPy : La biblioteca de Python más utilizada en Data Science. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/numpy-la-biblioteca-python
+- DataScientest. (2023c, octubre 30). NumPy : La biblioteca de Python más utilizada en Data Science. Formación En Ciencia de Datos | DataScientest.com.https://datascientest.com/es/numpy-la-biblioteca-python
+- Pandas: herramienta básica para el Data Science. (2019, 8 abril). Máster En Data Science. https://www.master-data-scientist.com/pandas-herramienta- data-science/
