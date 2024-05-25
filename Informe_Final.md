@@ -116,6 +116,9 @@ Estas gráficas muestran el número de pagos de los préstamos para los meses qu
 
 Esta gráfica se representa los tipos de préstamos relacionados con el estado del préstamos, haciendo la comparativa de de las barras azules que si han pagado y las barras naranjas quedando como deudores
 
+#### Numpy
+
+
 5. Conclusiones
 6. Bibliografía
 - https://www.kaggle.com/datasets/wordsforthewise/lending-club
