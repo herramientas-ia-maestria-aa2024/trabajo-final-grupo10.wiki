@@ -117,22 +117,21 @@ Contiene un total de 93 variables y 1 296 572 registros
 
 En esta gráfica se representa los estados de Estados Unidos, donde más prestamos realiza la gente, esta gráfica fue hecha a partir de la librería plotly
 
-![WhatsApp Image 2024-05-22 at 7 52 12 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/e2e19f62-fa65-4f78-99f7-e9c57ab218a4)
-
-Estas gráficas muestran el número de pagos de los préstamos para los meses que se solicitaron, así como la propiedad de la persona que solicita el préstamo, la tercera muestran dónde se encuentra el préstamo y la cuarta muestran el propósito por el cual solicitaron el préstamo.
-
 ![WhatsApp Image 2024-05-22 at 8 09 33 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/d5b8cfa5-2dbb-4844-8027-57a4d6a06099)
 
 Esta gráfica se representa los tipos de préstamos relacionados con el estado del préstamos, haciendo la comparativa de de las barras azules que si han pagado y las barras naranjas quedando como deudores
 
+![WhatsApp Image 2024-05-22 at 7 52 12 PM](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032605/e2e19f62-fa65-4f78-99f7-e9c57ab218a4)
 
+Estas gráficas muestran el número de pagos de los préstamos para los meses que se solicitaron, así como la propiedad de la persona que solicita el préstamo, la tercera muestran dónde se encuentra el préstamo y la cuarta muestran el propósito por el cual solicitaron el préstamo.
 
+![gw chart 165821](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032548/437a26e8-3d39-4676-9421-1e8d86545124)
 
+En esta gráfica se representa la fecha en la que se cumplió el pago total del préstamo
 
+![gw chart 179413](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo10/assets/56032548/d0698168-2e7a-441b-b2b7-2a6d11027f62)
 
-
-
-
+Se observa los años en en los que el cliente es trabajador y el medio por el cual esta solicitando el préstamo  
 
 ## 5. Conclusiones
 ## 6. Bibliografía
