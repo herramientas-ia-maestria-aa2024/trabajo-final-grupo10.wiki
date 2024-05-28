@@ -6,7 +6,7 @@ La aplicación desarrollada en este proyecto se centrará en el procesamiento y 
 
 Una vez integrados los datasets, se agregarán cinco columnas adicionales, generadas en función del contexto de los datos, estas nuevas columnas proporcionarán información derivada que enriquecerá el análisis y permitirá obtener insights más profundos, finalmente, para visualizar los resultados, se emplearán tres librerías de visualización: Matplotlib, Bokeh y Pywalker. Cada una de estas librerías será utilizada para crear dos visualizaciones, sumando un total de seis visualizaciones que presentarán de manera clara y comprensible las tendencias y patrones encontrados en los datos.
 
-Para el desarrollo de este proyecto se utilizará un caso de estudio particular, que se centra en LendingClub, la plataforma de préstamos entre particulares más grande del mundo, con sede en San Francisco, California. LendingClub fue la primera empresa de préstamos entre particulares en registrar sus ofertas como valores con la Comisión de Bolsa y Valores (SEC) y en ofrecer la negociación de préstamos en un mercado secundario, resolver este caso de estudio nos dará una idea de cómo se resuelven problemas empresariales reales utilizando el análisis exploratorio de datos (EDA) y el aprendizaje automático (Machine Learning).
+Para el desarrollo de este proyecto se utilizará un caso de estudio particular, que se centra en LendingClub, la plataforma de préstamos entre particulares más grande del mundo, con sede en San Francisco, California. LendingClub fue la primera empresa de préstamos entre particulares en registrar sus ofertas como valores con la Comisión de Bolsa y Valores (SEC) y en ofrecer la negociación de préstamos en un mercado secundario, resolver este caso de estudio nos dará una idea de cómo se resuelven problemas empresariales reales utilizando el análisis exploratorio de datos (EDA).
 
 ## 2. Marco teórico de las tecnologías/librerías usadas
 ### Librerias Usadas
@@ -170,8 +170,8 @@ Se observa los años en en los que el cliente es trabajador y el medio por el cu
 ## 5. Conclusiones
 
 1. La aplicación puede integrar datos de dos fuentes heterogéneas utilizando Pandas, lo que demuestra la versatilidad y capacidad de esta librería para manejar diversos formatos y orígenes de datos.
-2. El proyecto demuestra cómo estas técnicas pueden usarse para obtener insights útiles y tomar decisiones informadas en un entorno empresarial a través del análisis exploratorio de datos (EDA) y el aprendizaje automático. Esto demuestra la relevancia del EDA y el ML en la mejora de procesos comerciales y la resolución de problemas complejos.
-3. El caso de estudio de LendingClub ofrece un contexto real y relevante para la aplicación de técnicas de aprendizaje automático y análisis de datos. Este método práctico no solo demuestra cómo se pueden aplicar ideas teóricas, sino que también ofrece soluciones concretas a problemas empresariales que ocurren en el mundo real.
+2. El proyecto demuestra cómo estas técnicas pueden usarse para obtener insights útiles y tomar decisiones informadas en un entorno empresarial a través del análisis exploratorio de datos (EDA). Esto demuestra la relevancia del EDA y el ML en la mejora de procesos comerciales y la resolución de problemas complejos.
+3. El caso de estudio de LendingClub ofrece un contexto real y relevante para el análisis de datos. Este método práctico no solo demuestra cómo se pueden aplicar ideas teóricas, sino que también ofrece soluciones concretas a problemas empresariales que ocurren en el mundo real.
 4. El uso de tres librerías de visualización (Matplotlib, Bokeh y Pywalker) para crear un total de seis visualizaciones garantiza una representación clara y comprensible de los resultados. Cada librería tiene sus propias fortalezas, ofreciendo una amplia gama de técnicas visuales que se adaptan a una variedad de tipos de análisis y audiencias.
 
 ## 6. Bibliografía
