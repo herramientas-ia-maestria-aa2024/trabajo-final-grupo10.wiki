@@ -27,6 +27,16 @@ NumPy, abreviatura de "Numerical Python", es una biblioteca de código abierto e
 La plataforma se basa en objetos multidimensionales llamados "arrays" y proporciona un conjunto de herramientas para la integración en Python. Combina las ventajas de C y Python, sirviendo como una alternativa poderosa a MATLAB. Los datos numéricos organizados en arrays permiten realizar funciones y operaciones multidimensionales, lo que simplifica enormemente muchas tareas en Data Science.
 
 Lo que distingue a esta biblioteca es su capacidad para manejar cuadros y matrices de gran tamaño, necesarios en muchas técnicas de análisis de datos. Facilita la extracción de información valiosa mediante funciones matemáticas y estadísticas avanzadas. La estructura de datos principal, el "ndarray" (n-dimensional array), permite realizar operaciones complejas con pocas líneas de código, asegurando eficiencia y rendimiento. Además, otras bibliotecas populares como TensorFlow y Scikit-learn dependen en gran medida de estos arrays para realizar cálculos avanzados y multiplicaciones de matrices.(DataScientest, 2023c)
+#### Searbon
+Seaborn es una biblioteca para la creación de gráficos estadísticos en Python, basada en Matplotlib e integrada con las estructuras de Pandas. Esta herramienta simplifica el proceso de visualización y ofrece funciones avanzadas que permiten explorar y comprender los datos rápidamente. A través de sus capacidades de mapeo semántico y agregación estadística, Seaborn convierte datos complejos en visualizaciones claras y significativas, absorbiendo la complejidad inherente de Matplotlib.
+
+Una de las principales ventajas de Seaborn es su capacidad para generar diversos tipos de visualizaciones, incluyendo gráficos relacionales, categóricos, de distribución y de regresión. Con su sintaxis simplificada y temas predeterminados atractivos, es ideal para la visualización estadística. Además, su integración con los data frames de Pandas supera a la de Matplotlib, proporcionando una extensión más amigable para crear gráficos de alta calidad en Python mediante métodos más sencillos y efectivos.(DataScientest, 2023e)
+#### Scipy 
+SciPy en Python es una biblioteca de código abierto diseñada para resolver problemas matemáticos, científicos, de ingeniería y técnicos. Permite manipular y visualizar datos mediante una amplia gama de comandos de alto nivel en Python, y se basa en la extensión NumPy, también se pronuncia como "Sigh Pi".
+Esta biblioteca es especialmente útil por sus numerosos subpaquetes que abordan problemas comunes en la computación científica. Es la más utilizada en su campo, solo superada por la biblioteca GNU para C/C++ o Matlab. Además de ser fácil de usar y comprender, ofrece una potente capacidad computacional y puede operar con matrices de NumPy.Campbell (2024)
+
+
+#### 
 
 
 - Para el desarrollo de este proyecto se hizo uso de la metodología CRISP-DM, que sirve para llevar una estructura ordenada en la minería de datos, dicha metodología consta de 6 fases, que son las siguientes:
@@ -138,3 +148,5 @@ Se observa los años en en los que el cliente es trabajador y el medio por el cu
 - https://www.kaggle.com/datasets/wordsforthewise/lending-club
 - DataScientest. (2023c, octubre 30). NumPy : La biblioteca de Python más utilizada en Data Science. Formación En Ciencia de Datos | DataScientest.com.https://datascientest.com/es/numpy-la-biblioteca-python
 - Pandas: herramienta básica para el Data Science. (2019, 8 abril). Máster En Data Science. https://www.master-data-scientist.com/pandas-herramienta- data-science/
+- DataScientest. (2023e, octubre 30). Seaborn: todo sobre la herramienta de Data Visualization Python. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/seaborn-la-herramienta-de-data-visualization-python#:~:text=Seaborn%20es%20una%20biblioteca%20para,y%20comprender%20r%C3%A1pidamente%20los%20datos.
+- Campbell, S. (2024, 9 marzo). SciPy in Python Tutorial: What is, Library, Function & Examples. Guru99. https://www.guru99.com/es/scipy-tutorial.html
