@@ -114,31 +114,6 @@ A continuación se describe cada atributo del conjunto de datos, proporcionando 
 
 ------
 
-**3. Preparación de los datos:**
-
-La preparación de los datos es una fase crítica en el proceso de análisis de datos y minería de datos, en este apartado buscamos limpiar y transformar los datos brutos para que estén listos para el análisis, por lo que realizamos actividades como:
-
-**Limpieza de datos:** Eliminamos los valores nulos, corregimos datos incorrectos o inconsistentes, también conocidos como valores atípicos y efectuamos un manejo de datos faltantes.
-
-**Transformación de datos:** Se realiza la normalización y escalado de características, codificamos variables categóricas, en caso de existir, y creamos nuevas variables derivadas.
-
-**Integración de datos:** Combinamos con múltiples fuentes de datos, en nuestro caso con una base de datos Postgress, para formar un único conjunto de datos.
-
-**Reducción de datos:** Seleccionamos las características más relevantes para reducir la dimensionalidad del conjunto de datos y mejorar la eficiencia del análisis.
-
-**4. Modelado:**
-
-En el modelado se aplican técnicas de aprendizaje automático para crear modelos predictivos basados en los datos preparados, se comienza con la selección del modelo, donde se eligen los algoritmos de aprendizaje automático más adecuados para el problema en cuestión, tales como regresión logística, árboles de decisión o redes neuronales, luego, se entrena el modelo utilizando el conjunto de datos de entrenamiento para enseñarle a reconocer patrones y hacer predicciones. Durante este entrenamiento, se ajustan los hiperparámetros del modelo para optimizar su rendimiento y se emplea la validación cruzada, una técnica que divide los datos en múltiples subconjuntos, permitiendo validar la capacidad predictiva del modelo y evitando el sobreajuste, con el fin de asegurar que el modelo seleccionado sea robusto y eficiente para predecir el incumplimiento de préstamos.
-
-**5. Evaluación:**
-
-La evaluación es la fase en la que se mide el rendimiento del modelo para asegurarse de que cumple con los objetivos establecidos, aquí utilizamos diversas métricas de rendimiento, como precisión, recall, F1-score, AUC-ROC y error cuadrático medio, que proporcionan una visión detallada de la eficacia del modelo, El cual se compara con un conjunto de datos de prueba para verificar su capacidad de generalización a datos no vistos, lo que es crucial para asegurar su aplicabilidad en situaciones reales y se realiza un análisis profundo de los resultados obtenidos para entender cómo y por qué el modelo está funcionando de una manera particular, de ser necesario, se realizan ajustes adicionales al modelo o se repiten las fases de preparación y modelado para mejorar su rendimiento y garantizar que esté alineado con los objetivos del negocio.
-
-**6. Despliegue:**
-
-El despliegue es la fase final del proyecto donde el modelo desarrollado se pone en producción para ser utilizado en un entorno real, lo que implica la implementación del modelo, integrándolo en los sistemas existentes de la empresa, como aplicaciones web o sistemas de gestión de bases de datos, una vez en producción, el modelo debe ser monitoreado y mantenido regularmente para detectar y corregir problemas, asegurando que continúe siendo preciso y relevante con el tiempo, por lo cual es fundamental realizar actualizaciones periódicas y reentrenamientos del modelo con nuevos datos para mantener su eficacia.
-
-
 ## Descripción del dataset usado
 
 Este dataset contiene toda la información de LendingClub que se encuentra en su sitio web. Los archivos de préstamos aceptados y rechazados están separados. Los puntajes FICO, que solo se pueden descargar cuando inicia sesión en LendingClub, también están incluidos en los préstamos aceptados.
