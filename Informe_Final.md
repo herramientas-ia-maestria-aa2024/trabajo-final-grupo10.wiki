@@ -168,6 +168,12 @@ En esta gráfica se representa la fecha en la que se cumplió el pago total del 
 Se observa los años en en los que el cliente es trabajador y el medio por el cual esta solicitando el préstamo  
 
 ## 5. Conclusiones
+
+1. La aplicación puede integrar datos de dos fuentes heterogéneas utilizando Pandas, lo que demuestra la versatilidad y capacidad de esta librería para manejar diversos formatos y orígenes de datos.
+2. El proyecto demuestra cómo estas técnicas pueden usarse para obtener insights útiles y tomar decisiones informadas en un entorno empresarial a través del análisis exploratorio de datos (EDA) y el aprendizaje automático. Esto demuestra la relevancia del EDA y el ML en la mejora de procesos comerciales y la resolución de problemas complejos.
+3. El caso de estudio de LendingClub ofrece un contexto real y relevante para la aplicación de técnicas de aprendizaje automático y análisis de datos. Este método práctico no solo demuestra cómo se pueden aplicar ideas teóricas, sino que también ofrece soluciones concretas a problemas empresariales que ocurren en el mundo real.
+4. El uso de tres librerías de visualización (Matplotlib, Bokeh y Pywalker) para crear un total de seis visualizaciones garantiza una representación clara y comprensible de los resultados. Cada librería tiene sus propias fortalezas, ofreciendo una amplia gama de técnicas visuales que se adaptan a una variedad de tipos de análisis y audiencias.
+
 ## 6. Bibliografía
 - https://www.kaggle.com/datasets/wordsforthewise/lending-club
 - DataScientest. (2023c, octubre 30). NumPy : La biblioteca de Python más utilizada en Data Science. Formación En Ciencia de Datos | DataScientest.com.https://datascientest.com/es/numpy-la-biblioteca-python
