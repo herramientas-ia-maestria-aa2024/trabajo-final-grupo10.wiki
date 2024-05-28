@@ -36,7 +36,22 @@ Esta biblioteca es especialmente útil por sus numerosos subpaquetes que abordan
 Matplotlib es una biblioteca esencial en Python para generar visualizaciones estáticas, cruciales en Ciencia de Datos y Machine Learning, como gráficos de líneas, de dispersión, histogramas y gráficos categóricos, aunque también soporta visualizaciones animadas e interactivas, estas no serán abordadas en este curso por su menor relevancia. Requiere conocimientos de programación en Python y depende de la biblioteca NumPy, la Academia Online ofrece cursos de Python y NumPy, proporcionando la base necesaria para trabajar con esta herramienta, que también se integra bien con otras bibliotecas como Pandas, TensorFlow, y Scikit-Learn.
 Esta biblioteca es fundamental en diversas etapas del ciclo de vida de proyectos de Ciencia de Datos y Machine Learning. En Ciencia de Datos, facilita la limpieza de datos, el análisis exploratorio y la comunicación de resultados, en Machine Learning, es valiosa para el pre-procesamiento de datos, la extracción de características y la construcción de modelos, convirtiéndose en una herramienta indispensable para desarrollar visualizaciones efectivas y comprensibles.(Codificando Bits, s. f.)
 
-#### 
+#### hvplot pandas
+HV Plot es una biblioteca de visualización que facilita la creación de gráficos interactivos a partir de datos en contenedores de datos de Python. Se destaca especialmente en su integración con Pandas, uno de los contenedores de datos más utilizados en el ecosistema de Python, permitiendo generar visualizaciones dinámicas y atractivas.(Crea gráficos interactivos en Python con hvPlot, 2024)
+
+#### Tensorflow
+ensorFlow es una biblioteca de código abierto esencial para el desarrollo de inteligencia artificial y aprendizaje automático, creada por Google para abordar las necesidades de las redes neuronales artificiales, permite construir y entrenar redes neuronales que detectan patrones y razonamientos similares a los humanos.
+
+Además de su capacidad para trabajar con redes neuronales, TensorFlow es multiplataforma, compatible con GPUs, CPUs e incluso con unidades de procesamiento de tensores (TPUs), su papel es crucial en la creación e implementación de modelos de aprendizaje automático, facilitando la automatización de numerosos procesos mediante APIs intuitivas que simplifican la creación y entrenamiento de estos modelos. (¿Qué Es TensorFlow y Para Qué Sirve?, 2024c)
+#### SQLAlchemy
+SQLAlchemy es una herramienta esencial en el ecosistema de Python para facilitar el acceso y la manipulación de bases de datos relacionales. Ofrece una abstracción independiente del motor de la base de datos, lo que permite la compatibilidad con una variedad de sistemas de gestión de bases de datos populares como PostgreSQL, MySQL, Oracle y SQLite. Su funcionalidad principal radica en su mapeo objeto-relacional (ORM), que traduce las estructuras de datos de la base de datos en clases Python y las operaciones en sentencias SQL de manera automática. Esto simplifica significativamente el desarrollo de aplicaciones al permitir que los desarrolladores interactúen con la base de datos utilizando objetos y métodos familiares en Python, en lugar de tener que escribir consultas SQL directamente.
+
+Además de su ORM, SQLAlchemy ofrece una interfaz uniforme para interactuar con diversos controladores de bases de datos Python que siguen el estándar DBAPI. Esta integración simplifica aún más el proceso de acceso a la base de datos al proporcionar una capa de abstracción que permite a los desarrolladores cambiar fácilmente entre diferentes motores de base de datos sin tener que modificar mucho el código.(J2logo,2022)
+
+
+
+
+
 
 
 - Para el desarrollo de este proyecto se hizo uso de la metodología CRISP-DM, que sirve para llevar una estructura ordenada en la minería de datos, dicha metodología consta de 6 fases, que son las siguientes:
@@ -151,3 +166,6 @@ Se observa los años en en los que el cliente es trabajador y el medio por el cu
 - DataScientest. (2023e, octubre 30). Seaborn: todo sobre la herramienta de Data Visualization Python. Formación En Ciencia de Datos | DataScientest.com. https://datascientest.com/es/seaborn-la-herramienta-de-data-visualization-python#:~:text=Seaborn%20es%20una%20biblioteca%20para,y%20comprender%20r%C3%A1pidamente%20los%20datos.
 - Campbell, S. (2024, 9 marzo). SciPy in Python Tutorial: What is, Library, Function & Examples. Guru99. https://www.guru99.com/es/scipy-tutorial.html
 - Codificando Bits. (s. f.). 1 - Qué Es Matplotlib y Su Importancia En la Ciencia de Datos y el Machine Learning | Codificando Bits. https://www.codificandobits.com/curso/matplotlib-ciencia-de-datos-machine-learning/1-que-es-matplotlib-e-importancia-ciencia-de-datos-machine-learning/
+Crea gráficos interactivos en Python con hvPlot. (2024). Toolify.ai. Recuperado el 28 de mayo de 2024, de https://www.toolify.ai/es/ai-news-es/crea-grficos-interactivos-en-python-con-hvplot-606261
+- ¿Qué es TensorFlow y para qué sirve? (2024c, abril 11). ¿Qué Es TensorFlow y Para Qué Sirve? https://www.incentro.com/es-ES/blog/que-es-tensorflow
+- J2logo. (2022, 16 enero). SQLAlchemy. Tutorial de Python SQLAlchemy. Guía de inicio. J2LOGO. https://j2logo.com/python/sqlalchemy-tutorial-de-python-sqlalchemy-guia-de-inicio/
